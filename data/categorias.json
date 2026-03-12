@@ -1,0 +1,7 @@
+[
+  { "id": "1", "nombre": "Alimentación" },
+  { "id": "2", "nombre": "Movilidad" },
+  { "id": "3", "nombre": "Salud" },
+  { "id": "4", "nombre": "Entretenimiento" },
+  { "id": "5", "nombre": "Alquiler" }  
+]
